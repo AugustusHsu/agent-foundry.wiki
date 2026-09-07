@@ -4,4 +4,4 @@
 唯一可寫的真相是內部 repo `agent-foundry` 的 `docs/handbook/`；本站由 `scripts/publish-wiki.sh` 於每次手冊變更合併進 main 後同步產生。
 在此編輯的內容會在下次同步時**被偵測到並擋下同步**（不是被覆蓋）——請改回源頭發 PR／開工單。
 
-來源 commit：`7d00e30161dd4f46819267b4f7ffc3689372a3eb`
+來源 commit：`fc666dffa7fc480001b36e11ab2d645322bd7890`
